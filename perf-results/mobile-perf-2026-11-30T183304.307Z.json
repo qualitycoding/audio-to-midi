@@ -1,0 +1,16 @@
+{
+  "schema": "a2m-perf/1",
+  "appCommit": "d1db1ef",
+  "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+  "device": "Pixel 7 (emulated, 4x CPU throttle)",
+  "backend": "wasm",
+  "hardwareConcurrency": 4,
+  "stemSeconds": 240,
+  "decodeMs": 219.79999999999563,
+  "analysisMs": 168010.2,
+  "realtimeFactor": 1.4284846991432663,
+  "zoomFrameMsMedian": 8.89999999999418,
+  "zoomFrameMsP95": 11.5,
+  "playStartLatencyMs": 0,
+  "timestampUtc": "2026-11-30T18:33:04.307Z"
+}
