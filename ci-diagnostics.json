@@ -1,0 +1,13 @@
+{
+  "project": "mobile-chromium",
+  "generatedAt": "2026-12-07T18:35:59.949Z",
+  "stats": {
+    "startTime": "2026-12-07T18:35:29.589Z",
+    "duration": 30148.802000000003,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "failures": []
+}
