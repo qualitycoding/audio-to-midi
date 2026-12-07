@@ -1,0 +1,13 @@
+{
+  "project": "desktop-perf",
+  "generatedAt": "2026-12-07T18:36:05.028Z",
+  "stats": {
+    "startTime": "2026-12-07T18:35:07.003Z",
+    "duration": 57066.335,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "failures": []
+}

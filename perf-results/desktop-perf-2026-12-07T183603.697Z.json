@@ -1,0 +1,16 @@
+{
+  "schema": "a2m-perf/1",
+  "appCommit": "d1db1ef",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Safari/537.36",
+  "device": "Desktop Chrome (CI runner)",
+  "backend": "wasm",
+  "hardwareConcurrency": 4,
+  "stemSeconds": 240,
+  "decodeMs": 146.40000000002328,
+  "analysisMs": 48758.79999999999,
+  "realtimeFactor": 4.9221884049648486,
+  "zoomFrameMsMedian": 2.400000000023283,
+  "zoomFrameMsP95": 4.2000000000116415,
+  "playStartLatencyMs": 0,
+  "timestampUtc": "2026-12-07T18:36:03.697Z"
+}
