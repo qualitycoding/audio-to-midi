@@ -1,0 +1,13 @@
+{
+  "project": "chromium",
+  "generatedAt": "2026-12-15T00:42:52.635Z",
+  "stats": {
+    "startTime": "2026-12-15T00:42:06.984Z",
+    "duration": 45364.766,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "failures": []
+}
