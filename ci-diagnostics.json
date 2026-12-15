@@ -1,0 +1,13 @@
+{
+  "project": "mobile-perf",
+  "generatedAt": "2026-12-15T00:44:42.102Z",
+  "stats": {
+    "startTime": "2026-12-15T00:41:55.237Z",
+    "duration": 165494.032,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "failures": []
+}
