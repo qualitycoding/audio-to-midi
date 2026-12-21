@@ -1,0 +1,13 @@
+{
+  "project": "mobile-webkit",
+  "generatedAt": "2026-12-21T14:24:54.293Z",
+  "stats": {
+    "startTime": "2026-12-21T14:24:00.840Z",
+    "duration": 53239.501,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "failures": []
+}
