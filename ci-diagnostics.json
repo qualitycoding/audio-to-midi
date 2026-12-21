@@ -1,0 +1,13 @@
+{
+  "project": "webkit",
+  "generatedAt": "2026-12-21T14:25:23.391Z",
+  "stats": {
+    "startTime": "2026-12-21T14:24:41.318Z",
+    "duration": 41793.662000000004,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "failures": []
+}
